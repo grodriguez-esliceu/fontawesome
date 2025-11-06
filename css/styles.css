@@ -1,0 +1,87 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e6ac0f; 
+}
+
+.tab-container-1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1d1a1a; 
+    padding: 20px 0;
+    gap: 60px; 
+}
+
+.tab-container-1 p {
+    margin-top: 8px;
+    font-size: 14px;
+    color: white;
+}
+
+.tab-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.tab-1:hover {
+    transform: scale(1.1)
+}
+
+.tab-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.tab-2:hover {
+    transform: scale(1.1);
+}
+
+.tab-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.tab-3:hover {
+    transform: scale(1.1) 
+}
+
+.tab-4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.tab-4:hover {
+    transform: scale(1.1);
+}
+
+.tab-5 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.tab-5:hover {
+    transform: scale(1.1);
+}
+
+.tab-6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #ffffff;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+.tab-6:hover {
+    transform: scale(1.1);
+}
